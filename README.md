@@ -1,4 +1,4 @@
-# Implementacion independiente del sistema de tareas distribuidas.
+# Sistema de tareas distribuidas.
 
 Crea un pool de workers internos usando hilos y reparte las tareas con una cola compartida.
 
